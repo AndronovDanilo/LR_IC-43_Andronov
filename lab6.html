@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №6 — Прототипи. Класи. DOM. Події. Делегування подій (ІС-43)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <div class="header-top">
+                <div>
+                    <span class="header-badge">Лабораторна робота №6 · Варіант №1 (непарні)</span>
+                    <h1>Прототипи. Класи. DOM. Події. Об'єкт події. Делегування подій</h1>
+                    <p class="header-meta">
+                        Виконавець: <strong>Андронов Данило</strong>, група <strong>ІС-43</strong> (№1 у списку) ·
+                        Дисципліна «Web-орієнтовані технології. Frontend розробка»
+                    </p>
+                </div>
+                <nav class="header-nav" aria-label="Навігація лабораторними роботами">
+                    <a class="nav-link" href="index.html">← ЛР №5 (index.html)</a>
+                    <a class="nav-link" href="lab4.html">ЛР №4 (lab4.html)</a>
+                    <a class="nav-link" href="lab7.html">ЛР №7 (lab7.html) →</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <p class="console-hint">
+            Кожне завдання Варіанта №1 (<strong>№ 1, 3, 5, 7, 8, 9, 10</strong>) винесено на окрему ізольовану сторінку зі спільним файлом стилів <code>css/style.css</code> та модулем <code>js/lesson-6.js</code>. Відкривайте консоль браузера (<strong>DevTools → Console</strong>, клавіша <code>F12</code>) для перегляду логів.
+        </p>
+
+        <section class="lab6-grid" aria-label="Список завдань Варіанта №1">
+            <article class="card">
+                <h2>Завдання №1 — Кнопка «SHOW ME»</h2>
+                <p class="card-subtitle">Зчитування поточного значення поля введення та виведення його у <code>console.log()</code> при натисканні кнопки.</p>
+                <a class="btn btn-primary" href="task-1.html">Відкрити Завдання №1 →</a>
+            </article>
+
+            <article class="card">
+                <h2>Завдання №3 — Приховати / Розкрити</h2>
+                <p class="card-subtitle">Перемикання типу інпута (<code>text</code> ↔ <code>password</code>) та підпису кнопки («Приховати» ↔ «Розкрити»).</p>
+                <a class="btn btn-primary" href="task-3.html">Відкрити Завдання №3 →</a>
+            </article>
+
+            <article class="card">
+                <h2>Завдання №5 — Слухач на <code>window</code> і <code>#place</code></h2>
+                <p class="card-subtitle">Визначення за об'єктом події, чи відбувся клік усередині зеленого прямокутника <code>div#place</code> (<code>true</code> / <code>false</code>).</p>
+                <a class="btn btn-primary" href="task-5.html">Відкрити Завдання №5 →</a>
+            </article>
+
+            <article class="card">
+                <h2>Завдання №7 — Навігація по DOM (<code>ul#categories</code>)</h2>
+                <p class="card-subtitle">Підрахунок категорій і вкладених елементів через <code>forEach()</code> та <code>firstElementChild</code> / <code>lastElementChild</code>.</p>
+                <a class="btn btn-primary" href="task-7.html">Відкрити Завдання №7 →</a>
+            </article>
+
+            <article class="card">
+                <h2>Завдання №8 — Форма <code>form.login-form</code></h2>
+                <p class="card-subtitle">Подія <code>submit</code> з <code>preventDefault()</code>, JS-валідація без <code>required</code>, збір через <code>elements</code>, <code>trim()</code> і <code>reset()</code>.</p>
+                <a class="btn btn-primary" href="task-8.html">Відкрити Завдання №8 →</a>
+            </article>
+
+            <article class="card">
+                <h2>Завдання №9 — Генератор кольору <code>&lt;body&gt;</code></h2>
+                <p class="card-subtitle">Зміна інлайн-стилю <code>document.body.style.backgroundColor</code> функцією <code>getRandomHexColor()</code> та оновлення <code>span.color</code>.</p>
+                <a class="btn btn-primary" href="task-9.html">Відкрити Завдання №9 →</a>
+            </article>
+
+            <article class="card">
+                <h2>Завдання №10 — Колекція блоків <code>#boxes</code></h2>
+                <p class="card-subtitle">Функції <code>createBoxes(amount)</code> та <code>destroyBoxes()</code> із валідацією діапазону <code>1..100</code> і кроком розміру <code>+10px</code>.</p>
+                <a class="btn btn-primary" href="task-10.html">Відкрити Завдання №10 →</a>
+            </article>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №6 · Завдання №10 — Колекція елементів #boxes (ІС-43)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/lesson-6.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <div class="header-top">
+                <div>
+                    <span class="header-badge">Лабораторна робота №6 · Завдання №10 (Обов'язкове)</span>
+                    <h1>Динамічне створення й очищення колекції елементів</h1>
+                    <p class="header-meta">Андронов Данило · Група ІС-43 · Спільний файл стилів <code>css/style.css</code></p>
+                </div>
+                <nav class="header-nav" aria-label="Навігація ЛР №6">
+                    <a class="nav-link" href="lab6.html">← Усі завдання ЛР №6</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="lab6-tasks-nav" aria-label="Завдання Таблиці №1">
+            <a class="lab6-pill-link" href="task-1.html">Завдання 1</a>
+            <a class="lab6-pill-link" href="task-3.html">Завдання 3</a>
+            <a class="lab6-pill-link" href="task-5.html">Завдання 5</a>
+            <a class="lab6-pill-link" href="task-7.html">Завдання 7</a>
+            <a class="lab6-pill-link" href="task-8.html">Завдання 8</a>
+            <a class="lab6-pill-link" href="task-9.html">Завдання 9</a>
+            <a class="lab6-pill-link active" href="task-10.html">Завдання 10</a>
+        </nav>
+
+        <section class="lab6-card" aria-labelledby="task-10-heading">
+            <h2 id="task-10-heading" class="task-heading">ЗАВДАННЯ 10 — Колекція блоків <code>div#boxes</code></h2>
+            <p class="card-subtitle">Введіть число від <code>1</code> до <code>100</code>. Перший квадрат має розмір <code>30×30 px</code>, кожен наступний — на <code>10 px</code> більший. Повторне натискання <code>Create</code> замінює попередню колекцію.</p>
+
+            <div id="controls">
+                <input type="number" min="1" max="100" step="1" aria-label="Кількість елементів від 1 до 100" />
+                <button type="button" data-create>Create</button>
+                <button type="button" data-destroy>Destroy</button>
+            </div>
+
+            <div id="boxes"></div>
+
+            <p id="task-10-status" class="status-note" aria-live="polite"></p>
+        </section>
+    </main>
+</body>
+</html>

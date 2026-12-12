@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №7 · Завдання №2 — Форма зворотного зв'язку з localStorage (ІС-43)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/2-form.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <div class="header-top">
+                <div>
+                    <span class="header-badge">Лабораторна робота №7 · Завдання №2</span>
+                    <h1>Форма зворотного зв'язку зі збереженням у <code>localStorage</code></h1>
+                    <p class="header-meta">Андронов Данило · Група ІС-43 · Варіант №1 («MandryStay»)</p>
+                </div>
+                <nav class="header-nav" aria-label="Навігація ЛР №7">
+                    <a class="nav-link" href="lab7.html">← Усі завдання ЛР №7</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="lab6-tasks-nav" aria-label="Завдання ЛР №7">
+            <a class="lab6-pill-link" href="lab7-gallery.html">Завдання 1: Галерея (basicLightbox)</a>
+            <a class="lab6-pill-link active" href="2-form.html">Завдання 2: Форма (localStorage)</a>
+        </nav>
+
+        <section class="lab6-card" aria-labelledby="form-heading">
+            <h2 id="form-heading" class="task-heading">ЗАВДАННЯ №2 — Форма <code>form.feedback-form</code></h2>
+            <p class="card-subtitle">
+                Введені дані обрізаються через <code>trim()</code> і зберігаються у <code>localStorage["feedback-form-state"]</code> при події <code>input</code>. Після оновлення сторінки поля відновлюються; при неповному заповненні показується <code>alert("Fill please all fields")</code>.
+            </p>
+
+            <div class="feedback-form-wrap">
+                <form class="feedback-form" autocomplete="off" novalidate>
+                    <label>
+                        Email
+                        <input type="email" name="email" autofocus />
+                    </label>
+                    <label>
+                        Message
+                        <textarea name="message" rows="8"></textarea>
+                    </label>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+
+            <p id="feedback-form-status" class="status-note" aria-live="polite"></p>
+        </section>
+    </main>
+</body>
+</html>

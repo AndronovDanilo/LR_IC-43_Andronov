@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №6 · Завдання №5 — window та #place (ІС-43)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/lesson-6.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <div class="header-top">
+                <div>
+                    <span class="header-badge">Лабораторна робота №6 · Завдання №5 (Варіант 1)</span>
+                    <h1>Визначення зони кліку через слухач на <code>window</code></h1>
+                    <p class="header-meta">Андронов Данило · Група ІС-43 · Спільний файл стилів <code>css/style.css</code></p>
+                </div>
+                <nav class="header-nav" aria-label="Навігація ЛР №6">
+                    <a class="nav-link" href="lab6.html">← Усі завдання ЛР №6</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="lab6-tasks-nav" aria-label="Завдання Таблиці №1">
+            <a class="lab6-pill-link" href="task-1.html">Завдання 1</a>
+            <a class="lab6-pill-link" href="task-3.html">Завдання 3</a>
+            <a class="lab6-pill-link active" href="task-5.html">Завдання 5</a>
+            <a class="lab6-pill-link" href="task-7.html">Завдання 7</a>
+            <a class="lab6-pill-link" href="task-8.html">Завдання 8</a>
+            <a class="lab6-pill-link" href="task-9.html">Завдання 9</a>
+            <a class="lab6-pill-link" href="task-10.html">Завдання 10</a>
+        </nav>
+
+        <section class="lab6-card" aria-labelledby="task-5-heading">
+            <h2 id="task-5-heading" class="taskTitle">ЗАВДАННЯ 5</h2>
+            <p class="card-subtitle">Клік усередині зеленого прямокутника <code>div#place</code> виводить у Console <code>true</code>, клік у будь-якому іншому місці вікна — <code>false</code>.</p>
+
+            <div id="place" aria-label="Зелений прямокутник id=place"></div>
+
+            <p id="task-5-status" class="status-note" aria-live="polite">Натисніть на зелений прямокутник або за його межами і перевірте Console.</p>
+        </section>
+    </main>
+</body>
+</html>

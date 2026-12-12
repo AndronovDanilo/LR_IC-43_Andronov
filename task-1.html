@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №6 · Завдання №1 — SHOW ME (ІС-43)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/lesson-6.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <div class="header-top">
+                <div>
+                    <span class="header-badge">Лабораторна робота №6 · Завдання №1 (Варіант 1)</span>
+                    <h1>Виведення значення інпута у Console по кліку</h1>
+                    <p class="header-meta">Андронов Данило · Група ІС-43 · Спільний файл стилів <code>css/style.css</code></p>
+                </div>
+                <nav class="header-nav" aria-label="Навігація ЛР №6">
+                    <a class="nav-link" href="lab6.html">← Усі завдання ЛР №6</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="lab6-tasks-nav" aria-label="Завдання Таблиці №1">
+            <a class="lab6-pill-link active" href="task-1.html">Завдання 1</a>
+            <a class="lab6-pill-link" href="task-3.html">Завдання 3</a>
+            <a class="lab6-pill-link" href="task-5.html">Завдання 5</a>
+            <a class="lab6-pill-link" href="task-7.html">Завдання 7</a>
+            <a class="lab6-pill-link" href="task-8.html">Завдання 8</a>
+            <a class="lab6-pill-link" href="task-9.html">Завдання 9</a>
+            <a class="lab6-pill-link" href="task-10.html">Завдання 10</a>
+        </nav>
+
+        <section class="lab6-card" aria-labelledby="task-1-heading">
+            <h2 id="task-1-heading" class="task-heading">ЗАВДАННЯ №1</h2>
+            <p class="card-subtitle">Введіть довільний текст у поле та натисніть кнопку <strong>SHOW ME</strong>, щоб вивести значення у консоль браузера.</p>
+
+            <div class="task-inline-row" id="task-1-container">
+                <button type="button" id="task-1-btn" class="btn btn-primary">SHOW ME</button>
+                <input type="text" id="task-1-input" placeholder="Введіть текст..." aria-label="Поле введення Завдання 1" autocomplete="off">
+            </div>
+
+            <p id="task-1-status" class="status-note" aria-live="polite"></p>
+        </section>
+    </main>
+</body>
+</html>

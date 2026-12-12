@@ -291,3 +291,455 @@ body {
   color: var(--success);
   border: 1px solid #bbf7d0;
 }
+
+/* ==========================================================================
+   Стилі для Лабораторної роботи №6 (синхронізовано з css/style.css)
+   ========================================================================== */
+
+.lab6-tasks-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.lab6-pill-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background-color: #ffffff;
+  color: #1e3a8a;
+  border: 1px solid #cbd5e1;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.lab6-pill-link:hover {
+  background-color: #eff6ff;
+  border-color: #0284c7;
+  color: #0284c7;
+}
+
+.lab6-pill-link.active {
+  background-color: #1e3a8a;
+  border-color: #1e3a8a;
+  color: #ffffff;
+}
+
+.lab6-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.lab6-grid .card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.lab6-grid .card .btn {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.lab6-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+}
+
+.lab6-card h2,
+.lab6-card .task-heading,
+.lab6-card .taskTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 8px;
+  margin-bottom: 14px;
+}
+
+.lab6-card input[type="text"],
+.lab6-card input[type="password"],
+.lab6-card input[type="email"],
+.lab6-card input[type="number"] {
+  padding: 10px 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #0f172a;
+  background-color: #ffffff;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.lab6-card input[type="text"]:focus,
+.lab6-card input[type="password"]:focus,
+.lab6-card input[type="email"]:focus,
+.lab6-card input[type="number"]:focus {
+  outline: none;
+  border-color: #0284c7;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.18);
+}
+
+.task-inline-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.task-inline-row input {
+  flex: 1 1 240px;
+  max-width: 360px;
+}
+
+#place {
+  width: 170px;
+  height: 260px;
+  background-color: #008000;
+  border: 2px solid #14532d;
+  border-radius: 8px;
+  margin-top: 14px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 128, 0, 0.18);
+  transition: transform 0.12s ease;
+}
+
+#place:active {
+  transform: scale(0.99);
+}
+
+#categories {
+  list-style: none;
+  padding-left: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+
+#categories > .item {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+#categories > .item > h2 {
+  font-size: 1.08rem;
+  color: #0f172a;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+}
+
+#categories > .item > ul {
+  padding-left: 20px;
+  color: #334155;
+}
+
+#categories > .item > ul > li + li {
+  margin-top: 4px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 400px;
+  margin-top: 10px;
+}
+
+.login-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.login-form button[type="submit"] {
+  align-self: flex-start;
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  background-color: #1e3a8a;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.login-form button[type="submit"]:hover {
+  background-color: #172554;
+}
+
+.widget {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.widget p {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.widget .color {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 6px;
+  background-color: #e2e8f0;
+  font-family: "Consolas", monospace;
+  color: #0f172a;
+}
+
+.widget .change-color {
+  padding: 10px 18px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  background-color: #0284c7;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.widget .change-color:hover {
+  background-color: #0369a1;
+}
+
+#controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  margin-bottom: 18px;
+}
+
+#controls input[type="number"] {
+  width: 140px;
+}
+
+#controls button[data-create] {
+  padding: 10px 18px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  background-color: #1e3a8a;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+#controls button[data-create]:hover {
+  background-color: #172554;
+}
+
+#controls button[data-destroy] {
+  padding: 10px 18px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1px solid #fecaca;
+  background-color: #fef2f2;
+  color: #b91c1c;
+  cursor: pointer;
+}
+
+#controls button[data-destroy]:hover {
+  background-color: #fee2e2;
+}
+
+#boxes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px;
+  min-height: 48px;
+  padding: 14px;
+  background-color: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 10px;
+}
+
+/* ==========================================================================
+   Стилі для Лабораторної роботи №7: Галерея (basicLightbox) та Форма (2-form)
+   ========================================================================== */
+
+ul.gallery {
+  list-style: none;
+  max-width: 1128px;
+  margin: 20px auto 8px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: #f1f5f9;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+.gallery-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+}
+
+.gallery-image {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: zoom-in;
+}
+
+.gallery-link:hover .gallery-image,
+.gallery-link:focus-visible .gallery-image {
+  transform: scale(1.04);
+}
+
+.gallery-modal-figure {
+  margin: 0;
+  background-color: #0f172a;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+  max-width: min(92vw, 960px);
+}
+
+.gallery-modal-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 78vh;
+  object-fit: contain;
+}
+
+.gallery-modal-caption {
+  padding: 12px 18px;
+  color: #f8fafc;
+  font-size: 0.98rem;
+  font-weight: 600;
+  text-align: center;
+  background-color: #0f172a;
+}
+
+@media (max-width: 900px) {
+  ul.gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  ul.gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Завдання №2: form.feedback-form (за макетом Figma) */
+.feedback-form-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 12px 0;
+}
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 408px;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+.feedback-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+  font-weight: 500;
+}
+
+.feedback-form input[type="email"],
+.feedback-form textarea {
+  width: 100%;
+  padding: 8px 16px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+  background-color: #ffffff;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.feedback-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.feedback-form input[type="email"]:hover,
+.feedback-form textarea:hover {
+  border-color: #000000;
+}
+
+.feedback-form input[type="email"]:focus,
+.feedback-form textarea:focus {
+  outline: none;
+  border-color: #4e75ff;
+  box-shadow: 0 0 0 3px rgba(78, 117, 255, 0.18);
+}
+
+.feedback-form button[type="submit"] {
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 8px 16px;
+  min-width: 95px;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4e75ff;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.feedback-form button[type="submit"]:hover {
+  background-color: #6c8cff;
+}

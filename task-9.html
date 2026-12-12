@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №6 · Завдання №9 — Зміна кольору фону body (ІС-43)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/lesson-6.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <div class="header-top">
+                <div>
+                    <span class="header-badge">Лабораторна робота №6 · Завдання №9 (Обов'язкове)</span>
+                    <h1>Генератор випадкового кольору фону сторінки</h1>
+                    <p class="header-meta">Андронов Данило · Група ІС-43 · Спільний файл стилів <code>css/style.css</code></p>
+                </div>
+                <nav class="header-nav" aria-label="Навігація ЛР №6">
+                    <a class="nav-link" href="lab6.html">← Усі завдання ЛР №6</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="lab6-tasks-nav" aria-label="Завдання Таблиці №1">
+            <a class="lab6-pill-link" href="task-1.html">Завдання 1</a>
+            <a class="lab6-pill-link" href="task-3.html">Завдання 3</a>
+            <a class="lab6-pill-link" href="task-5.html">Завдання 5</a>
+            <a class="lab6-pill-link" href="task-7.html">Завдання 7</a>
+            <a class="lab6-pill-link" href="task-8.html">Завдання 8</a>
+            <a class="lab6-pill-link active" href="task-9.html">Завдання 9</a>
+            <a class="lab6-pill-link" href="task-10.html">Завдання 10</a>
+        </nav>
+
+        <section class="lab6-card" aria-labelledby="task-9-heading">
+            <h2 id="task-9-heading" class="task-heading">ЗАВДАННЯ 9 — Зміна кольору фону <code>&lt;body&gt;</code></h2>
+            <p class="card-subtitle">Клік по кнопці <code>Change color</code> генерує випадковий hex-колір функцією <code>getRandomHexColor()</code>, застосовує його як інлайн-стиль на <code>&lt;body&gt;</code> та записує у <code>span.color</code>.</p>
+
+            <div class="widget">
+                <p>Background color: <span class="color">-</span></p>
+                <button type="button" class="change-color">Change color</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

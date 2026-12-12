@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №7 · Завдання №1 — Галерея зображень із basicLightbox (ІС-43)</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <div class="header-top">
+                <div>
+                    <span class="header-badge">Лабораторна робота №7 · Завдання №1</span>
+                    <h1>Галерея зображень із делегуванням подій та <code>basicLightbox</code></h1>
+                    <p class="header-meta">Андронов Данило · Група ІС-43 · Варіант №1 («MandryStay»)</p>
+                </div>
+                <nav class="header-nav" aria-label="Навігація ЛР №7">
+                    <a class="nav-link" href="lab7.html">← Усі завдання ЛР №7</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="lab6-tasks-nav" aria-label="Завдання ЛР №7">
+            <a class="lab6-pill-link active" href="lab7-gallery.html">Завдання 1: Галерея (basicLightbox)</a>
+            <a class="lab6-pill-link" href="2-form.html">Завдання 2: Форма (localStorage)</a>
+        </nav>
+
+        <section class="lab6-card" aria-labelledby="gallery-heading">
+            <h2 id="gallery-heading" class="task-heading">ЗАВДАННЯ №1 — Галерея локацій і номерів «MandryStay»</h2>
+            <p class="card-subtitle">
+                Розмітка генерується динамічно у <code>js/gallery.js</code> з масиву <code>images</code>. Клік по картці делегується на <code>ul.gallery</code>, виводить шлях великого зображення у Console та відкриває модальне вікно <code>basicLightbox</code>; клік між картками ігнорується.
+            </p>
+
+            <ul class="gallery"></ul>
+
+            <p id="gallery-status" class="status-note" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>

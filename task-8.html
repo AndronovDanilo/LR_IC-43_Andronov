@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №6 · Завдання №8 — Форма form.login-form (ІС-43)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/lesson-6.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <div class="header-top">
+                <div>
+                    <span class="header-badge">Лабораторна робота №6 · Завдання №8 (Обов'язкове)</span>
+                    <h1>Обробка сабміту форми <code>form.login-form</code></h1>
+                    <p class="header-meta">Андронов Данило · Група ІС-43 · Спільний файл стилів <code>css/style.css</code></p>
+                </div>
+                <nav class="header-nav" aria-label="Навігація ЛР №6">
+                    <a class="nav-link" href="lab6.html">← Усі завдання ЛР №6</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="lab6-tasks-nav" aria-label="Завдання Таблиці №1">
+            <a class="lab6-pill-link" href="task-1.html">Завдання 1</a>
+            <a class="lab6-pill-link" href="task-3.html">Завдання 3</a>
+            <a class="lab6-pill-link" href="task-5.html">Завдання 5</a>
+            <a class="lab6-pill-link" href="task-7.html">Завдання 7</a>
+            <a class="lab6-pill-link active" href="task-8.html">Завдання 8</a>
+            <a class="lab6-pill-link" href="task-9.html">Завдання 9</a>
+            <a class="lab6-pill-link" href="task-10.html">Завдання 10</a>
+        </nav>
+
+        <section class="lab6-card" aria-labelledby="task-8-heading">
+            <h2 id="task-8-heading" class="task-heading">ЗАВДАННЯ 8 — Керування формою логіна</h2>
+            <p class="card-subtitle">Валідація виконується виключно через JavaScript (без атрибута <code>required</code>). Порожні поля викликають <code>alert('All form fields must be filled in')</code>; заповнена форма виводить <code>{ email, password }</code> у Console та скидається через <code>reset()</code>.</p>
+
+            <form class="login-form" novalidate>
+                <label>
+                    Email
+                    <input type="email" name="email" autocomplete="username" />
+                </label>
+                <label>
+                    Password
+                    <input type="password" name="password" autocomplete="current-password" />
+                </label>
+                <button type="submit">Log in</button>
+            </form>
+
+            <p id="task-8-status" class="status-note" aria-live="polite"></p>
+        </section>
+    </main>
+</body>
+</html>

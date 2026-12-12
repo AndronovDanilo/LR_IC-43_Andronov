@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №7 — Web-сховище. Web Storage API. Галерея basicLightbox (ІС-43)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <div class="header-top">
+                <div>
+                    <span class="header-badge">Лабораторна робота №7 · Варіант №1</span>
+                    <h1>Web-сховище. Web Storage API. Галерея та делегування подій</h1>
+                    <p class="header-meta">
+                        Виконавець: <strong>Андронов Данило</strong>, група <strong>ІС-43</strong> (№1 у списку) ·
+                        Дисципліна «Web-орієнтовані технології. Frontend розробка»
+                    </p>
+                </div>
+                <nav class="header-nav" aria-label="Навігація лабораторними роботами">
+                    <a class="nav-link" href="index.html">← ЛР №5 (index.html)</a>
+                    <a class="nav-link" href="lab6.html">ЛР №6 (lab6.html)</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <p class="console-hint">
+            Практичні завдання ЛР №7 для перевірки в браузері (<strong>DevTools → Console</strong> та <strong>Application → Local Storage</strong>). Функціонал пагінації каталогу й кошика бронювання інтегровано у власний застосунок <code>IC-43_appWEB-AndronovDanilo-FIOT-2026</code>.
+        </p>
+
+        <section class="lab6-grid" aria-label="Список завдань ЛР №7">
+            <article class="card">
+                <h2>Завдання №1 — Галерея зображень із <code>basicLightbox</code></h2>
+                <p class="card-subtitle">Динамічний рендер масиву <code>images</code> (9 локацій «MandryStay»), делегування кліків на <code>ul.gallery</code>, ігнорування кліків між картками та відкриття модального вікна <code>basicLightbox</code> через CDN jsDelivr.</p>
+                <a class="btn btn-primary" href="lab7-gallery.html">Відкрити Завдання №1 →</a>
+            </article>
+
+            <article class="card">
+                <h2>Завдання №2 — Форма зворотного зв'язку з <code>localStorage</code></h2>
+                <p class="card-subtitle">Форма <code>form.feedback-form</code> (<code>2-form.html</code> + <code>js/2-form.js</code>): делегування події <code>input</code> з <code>trim()</code>, ключ <code>"feedback-form-state"</code>, відновлення при перезавантаженні, валідація сабміту та очищення сховища.</p>
+                <a class="btn btn-primary" href="2-form.html">Відкрити Завдання №2 →</a>
+            </article>
+        </section>
+    </main>
+</body>
+</html>

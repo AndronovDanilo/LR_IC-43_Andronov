@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №6 · Завдання №3 — Приховати / Розкрити (ІС-43)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/lesson-6.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <div class="container">
+            <div class="header-top">
+                <div>
+                    <span class="header-badge">Лабораторна робота №6 · Завдання №3 (Варіант 1)</span>
+                    <h1>Перемикання видимості введеного тексту</h1>
+                    <p class="header-meta">Андронов Данило · Група ІС-43 · Спільний файл стилів <code>css/style.css</code></p>
+                </div>
+                <nav class="header-nav" aria-label="Навігація ЛР №6">
+                    <a class="nav-link" href="lab6.html">← Усі завдання ЛР №6</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="lab6-tasks-nav" aria-label="Завдання Таблиці №1">
+            <a class="lab6-pill-link" href="task-1.html">Завдання 1</a>
+            <a class="lab6-pill-link active" href="task-3.html">Завдання 3</a>
+            <a class="lab6-pill-link" href="task-5.html">Завдання 5</a>
+            <a class="lab6-pill-link" href="task-7.html">Завдання 7</a>
+            <a class="lab6-pill-link" href="task-8.html">Завдання 8</a>
+            <a class="lab6-pill-link" href="task-9.html">Завдання 9</a>
+            <a class="lab6-pill-link" href="task-10.html">Завдання 10</a>
+        </nav>
+
+        <section class="lab6-card" aria-labelledby="task-3-heading">
+            <h2 id="task-3-heading" class="task-heading">ЗАВДАННЯ 3</h2>
+            <p class="card-subtitle">Натискання кнопки перемикає атрибут <code>type</code> між <code>"text"</code> та <code>"password"</code> без зміни реального значення інпута.</p>
+
+            <div class="task-inline-row" id="task-3-container">
+                <input type="text" id="task-3-input" placeholder="пароль" aria-label="Поле пароля Завдання 3" autocomplete="off">
+                <button type="button" id="task-3-toggle-btn" class="btn btn-primary">Приховати</button>
+            </div>
+
+            <p id="task-3-status" class="status-note" aria-live="polite">Стан поля: відкрито (type="text")</p>
+        </section>
+    </main>
+</body>
+</html>

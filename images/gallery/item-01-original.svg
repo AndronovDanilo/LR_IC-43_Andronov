@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1112 640" width="1112" height="640">
+  <defs><linearGradient id="g1o" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0284c7"/><stop offset="100%" stop-color="#e0f2fe"/></linearGradient></defs>
+  <rect width="1112" height="640" fill="url(#g1o)"/>
+  <circle cx="910" cy="120" r="54" fill="#fef08a"/>
+  <polygon points="0,475 290,195 590,475" fill="#1e3a8a"/>
+  <polygon points="360,475 710,140 1112,475" fill="#0f172a"/>
+  <polygon points="710,140 632,235 788,235" fill="#ffffff"/>
+  <rect x="0" y="460" width="1112" height="180" fill="#15803d"/>
+  <polygon points="340,480 540,320 740,480" fill="#78350f"/>
+  <rect x="385" y="425" width="310" height="110" fill="#92400e"/>
+  <rect x="440" y="455" width="60" height="50" rx="4" fill="#fde047"/>
+  <rect x="580" y="455" width="60" height="50" rx="4" fill="#fde047"/>
+  <rect x="515" y="470" width="50" height="65" fill="#451a03"/>
+  <rect x="36" y="36" width="380" height="44" rx="10" fill="#0f172a" opacity="0.8"/>
+  <text x="56" y="64" font-family="sans-serif" font-size="22" font-weight="bold" fill="#ffffff">MandryStay · Буковель Шале</text>
+</svg>
