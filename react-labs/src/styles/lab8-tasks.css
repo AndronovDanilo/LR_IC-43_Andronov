@@ -1,0 +1,694 @@
+/* Strictly scoped styles for Lab 8 (Tasks 1-20) */
+
+/* Tasks 1-2: JS Refresher Interactive Runner */
+.task-scope-1,
+.task-scope-2 {
+  padding: 24px;
+  background: linear-gradient(180deg, #f8fafc 0%, #eff6ff 100%);
+  color: #0f172a;
+}
+
+.js-runner h2 {
+  margin: 0 0 6px;
+  font-size: 1.2rem;
+  color: #1e3a8a;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.js-runner-sub {
+  margin: 0 0 16px;
+  font-size: 0.92rem;
+  color: #475569;
+}
+
+.js-inputs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.js-inputs-grid label,
+.js-single-input label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.js-single-input {
+  margin-bottom: 14px;
+}
+
+.js-inputs-grid input,
+.js-single-input input {
+  padding: 9px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.98rem;
+  background: #ffffff;
+  color: #0f172a;
+}
+
+.js-inputs-grid input:focus,
+.js-single-input input:focus {
+  outline: none;
+  border-color: #0284c7;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.18);
+}
+
+.js-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.js-presets button {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #bfdbfe;
+  background: #ffffff;
+  color: #1e3a8a;
+  font-size: 0.83rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.js-presets button:hover {
+  background: #dbeafe;
+}
+
+.js-output-box {
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 0.92rem;
+}
+
+.js-output-val {
+  margin-top: 8px;
+  font-size: 1.08rem;
+}
+
+.js-output-val strong {
+  color: #38bdf8;
+}
+
+.js-json-out {
+  margin: 10px 0 0;
+  padding: 10px 12px;
+  background: #1e293b;
+  border-radius: 8px;
+  color: #a7f3d0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.88rem;
+  overflow-x: auto;
+}
+
+/* Tasks 3-5, 13: React Essentials */
+.task-scope-3,
+.task-scope-4,
+.task-scope-5,
+.task-scope-13 {
+  padding: 28px 24px;
+  background: linear-gradient(180deg, #1b152a 0%, #120d1f 100%);
+  color: #ede9fe;
+  font-family: 'Raleway', system-ui, sans-serif;
+}
+
+.task-scope-3 #app,
+.task-scope-4 #app,
+.task-scope-5 #app,
+.task-scope-13 #app {
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+.task-scope-3 h1,
+.task-scope-4 h1,
+.task-scope-5 h1,
+.task-scope-13 h1 {
+  margin: 0 0 12px;
+  color: #c4b5fd;
+  font-family: 'Lato', system-ui, sans-serif;
+}
+
+.task-scope-3 code {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #7dd3fc;
+}
+
+.task-scope-4 #user {
+  margin-top: 16px;
+  padding: 16px 20px;
+  border-radius: 8px;
+  background: #2b2144;
+  border: 1px solid #6d28d9;
+}
+
+.task-scope-4 #user h2 {
+  margin: 0 0 4px;
+  color: #ffffff;
+}
+
+.task-scope-4 #user p {
+  margin: 0;
+  color: #c4b5fd;
+}
+
+.task-scope-5 ul {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.task-scope-5 li {
+  padding: 16px;
+  border-radius: 8px;
+  background: #2b2144;
+  border: 1px solid #5b21b6;
+}
+
+.task-scope-5 li h2 {
+  margin: 0 0 4px;
+  font-size: 1.15rem;
+  color: #f5f3ff;
+}
+
+.task-scope-5 li p {
+  margin: 0;
+  color: #ddd6fe;
+}
+
+/* Task 6: Card Composition */
+.task-scope-6 {
+  padding: 24px;
+  font-family: 'Raleway', sans-serif;
+  background: linear-gradient(#dfdee0, #c3c3c4);
+  color: #e5d9f1;
+}
+
+.task-scope-6 #app > h1 {
+  margin: 0 0 16px;
+  text-align: center;
+  color: #203031;
+  font-family: 'Lato', sans-serif;
+}
+
+.task-scope-6 .card {
+  margin: 1.5rem auto;
+  padding: 2rem;
+  max-width: 30rem;
+  border-radius: 6px;
+  background: linear-gradient(#254041, #203031);
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+.task-scope-6 .card h2 {
+  margin: 0;
+  font-family: 'Lato', sans-serif;
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #e5d9f1;
+}
+
+.task-scope-6 .card p {
+  margin: 0.5rem 0;
+}
+
+.task-scope-6 .card a {
+  color: #b3f4f6;
+  text-decoration: none;
+}
+
+.task-scope-6 .card a:hover {
+  text-decoration: underline;
+}
+
+/* Tasks 7 & 8: Event Handling */
+.task-scope-7,
+.task-scope-8 {
+  padding: 28px 20px;
+  font-family: 'Raleway', sans-serif;
+  background: linear-gradient(#180d27, #0c0219);
+  color: #e5d9f1;
+}
+
+.task-scope-7 #app,
+.task-scope-8 #app {
+  margin: 0 auto;
+  padding: 1.5rem;
+  max-width: 28rem;
+  border-radius: 8px;
+  background: linear-gradient(#341a89, #3a1967);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.35);
+}
+
+.task-scope-7 h1,
+.task-scope-8 h1 {
+  margin: 0 0 1rem;
+  font-size: 1.45rem;
+  text-align: center;
+}
+
+.task-scope-7 label,
+.task-scope-8 label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+}
+
+.task-scope-7 input,
+.task-scope-8 input {
+  display: block;
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #e5d9f1;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.task-scope-7 #actions,
+.task-scope-8 #actions {
+  margin-top: 1rem;
+  text-align: right;
+}
+
+.task-scope-7 #actions button,
+.task-scope-8 #actions button {
+  padding: 0.55rem 1.2rem;
+  border: none;
+  border-radius: 4px;
+  background: #a855f7;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.task-scope-7 #actions button:hover,
+.task-scope-8 #actions button:hover {
+  background: #9333ea;
+}
+
+/* Tasks 9, 10, 11, 19, 20: State & Styling */
+.task-scope-9,
+.task-scope-10,
+.task-scope-11,
+.task-scope-19,
+.task-scope-20 {
+  padding: 36px 24px;
+  background: #2d2c2c;
+  color: #f8fafc;
+  text-align: center;
+  font-family: 'Raleway', system-ui, sans-serif;
+}
+
+.task-scope-9 p[data-testid="price"] {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin: 0 0 1rem;
+  color: #86efac;
+}
+
+.task-scope-9 button,
+.task-scope-10 button,
+.task-scope-11 button,
+.task-scope-19 button,
+.task-scope-20 button {
+  padding: 0.6rem 1.25rem;
+  border: none;
+  border-radius: 6px;
+  background: #8567fd;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.task-scope-9 button:hover,
+.task-scope-10 button:hover,
+.task-scope-11 button:hover,
+.task-scope-19 button:hover,
+.task-scope-20 button:hover {
+  background: #6d4aff;
+}
+
+.task-scope-10 #alert {
+  max-width: 24rem;
+  margin: 0 auto 1.25rem;
+  padding: 1.15rem;
+  border-radius: 8px;
+  background: #451a2b;
+  border: 2px solid #f43f5e;
+  color: #ffe4e6;
+}
+
+.task-scope-10 #alert h2 {
+  margin: 0 0 6px;
+  font-size: 1.2rem;
+}
+
+.task-scope-10 #alert p {
+  margin: 0 0 12px;
+}
+
+.task-scope-10 #alert button {
+  background: #e11d48;
+}
+
+.task-scope-11 p,
+.task-scope-19 p {
+  font-size: 1.45rem;
+  margin: 0 0 1rem;
+}
+
+.task-scope-11 p.active {
+  color: #f87171;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.task-scope-20 h2 {
+  margin: 0 0 8px;
+  color: #a5b4fc;
+}
+
+.task-scope-20 p {
+  margin: 0 0 16px;
+  color: #cbd5e1;
+}
+
+/* Task 12: Todo List */
+.task-scope-12 {
+  font-family: sans-serif;
+  padding: 2rem;
+  background-color: #2d2c2c;
+  color: #959090;
+  text-align: center;
+}
+
+.task-scope-12 ul {
+  margin: 0 auto;
+  padding: 0;
+  max-width: 24rem;
+}
+
+.task-scope-12 li {
+  list-style: none;
+  margin: 1rem 0;
+  padding: 1rem;
+  background-color: #444047;
+  color: #e2e8f0;
+  border: 2px solid #8567fd;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* Task 14: Flexible Input */
+.task-scope-14 {
+  padding: 24px;
+  font-family: 'Raleway', sans-serif;
+  background: linear-gradient(#979a99, #bcc1bf);
+  color: #2c312f;
+}
+
+.task-scope-14 #content {
+  width: 100%;
+  max-width: 25rem;
+  margin: 1rem auto;
+  padding: 1rem;
+  background: linear-gradient(#5d6965, #5b6d66);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.25);
+  border-radius: 6px;
+}
+
+.task-scope-14 input,
+.task-scope-14 textarea {
+  font: inherit;
+  padding: 0.45rem 0.6rem;
+  border-radius: 4px;
+  border: 1px solid #979a99;
+  background: #e5e8e7;
+  color: #1e293b;
+  width: 100%;
+  margin: 0.65rem 0;
+}
+
+/* Task 15: Flexible Button */
+.task-scope-15 {
+  padding: 24px;
+  font-family: 'Raleway', sans-serif;
+  background: linear-gradient(#f3f0f8, #d6d2db);
+  color: #030a1b;
+}
+
+.task-scope-15 section {
+  margin: 1rem auto;
+  max-width: 30rem;
+}
+
+.task-scope-15 h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+  color: #030a1b;
+}
+
+.task-scope-15 .button {
+  display: inline-block;
+  margin: 0.35rem 0.25rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: transparent;
+  font-family: 'Lato', sans-serif;
+  font-size: 0.95rem;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.task-scope-15 .icon-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.task-scope-15 .button-icon {
+  width: 1rem;
+  height: 1rem;
+  display: inline-flex;
+}
+
+.task-scope-15 .filled-button {
+  background: linear-gradient(#7fa1f7, #6085e4);
+  color: #030a1b;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.2);
+}
+
+.task-scope-15 .filled-button:hover {
+  background: linear-gradient(#89a9fb, #6890f6);
+}
+
+.task-scope-15 .filled-button:disabled {
+  background: #a3a9b7;
+  color: #3a445c;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.task-scope-15 .outline-button {
+  border: 1px solid #2658d6;
+  color: #2658d6;
+}
+
+.task-scope-15 .outline-button:hover {
+  background: #cbd8fc;
+}
+
+.task-scope-15 .text-button {
+  color: #2658d6;
+}
+
+.task-scope-15 .text-button:hover {
+  background: #cbd8fc;
+}
+
+/* Task 16: Two-Way Binding Review */
+.task-scope-16 {
+  padding: 20px;
+  font-family: 'Raleway', sans-serif;
+  background: linear-gradient(#180d27, #0c0219);
+  color: #e5d9f1;
+}
+
+.task-scope-16 #feedback {
+  max-width: 30rem;
+  margin: 1rem auto 1.5rem;
+  padding: 1rem;
+  background-color: #669ae7;
+  color: #041023;
+  border-radius: 4px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+}
+
+.task-scope-16 #feedback h2 {
+  margin: 0 0 0.75rem;
+}
+
+.task-scope-16 #feedback p {
+  margin: 0.5rem 0;
+}
+
+.task-scope-16 #feedback label {
+  display: block;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #364660;
+  font-size: 0.85rem;
+  margin: 0.25rem 0;
+}
+
+.task-scope-16 #feedback input,
+.task-scope-16 #feedback textarea {
+  font: inherit;
+  display: block;
+  margin: 0 0 1rem 0;
+  padding: 0.5rem;
+  width: 100%;
+  border-radius: 4px;
+  border: 1px solid #798aa9;
+  background-color: #b4c4e6;
+  color: #041023;
+}
+
+.task-scope-16 #draft {
+  font-family: 'Lato', sans-serif;
+  max-width: 30rem;
+  margin: 1rem auto;
+  padding: 1rem;
+  background-color: #67d7b0;
+  color: #0b3929;
+  border-radius: 4px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.task-scope-16 #draft h2 {
+  margin: 0 0 0.75rem;
+}
+
+.task-scope-16 #draft figure {
+  margin: 0;
+  padding: 0;
+}
+
+.task-scope-16 #draft blockquote {
+  margin: 0 1.5rem;
+  padding: 0.5rem 1rem;
+  background-color: #65b69a;
+  border-radius: 4px;
+  color: #042217;
+  font-style: italic;
+  min-height: 2.2rem;
+}
+
+.task-scope-16 #draft blockquote p {
+  margin: 0;
+}
+
+.task-scope-16 #draft figcaption {
+  margin: 0.35rem 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.task-scope-16 #draft button {
+  margin: 0.75rem 0 0;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  border: none;
+  background-color: #0b3929;
+  color: #ecf8f4;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.task-scope-16 .saved-feedback-note {
+  margin-top: 0.75rem;
+  font-size: 0.88rem;
+  color: #042217;
+}
+
+/* Tasks 17 & 18: Dynamic Inline vs Class Choice */
+.task-scope-17,
+.task-scope-18 {
+  padding: 36px 24px;
+  background: #1e1b2e;
+  color: #ffffff;
+  text-align: center;
+  font-family: 'Raleway', system-ui, sans-serif;
+}
+
+.task-scope-17 h1,
+.task-scope-18 h1 {
+  margin: 0 0 1.25rem;
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+.task-scope-18 h1.highlight-green {
+  color: #22c55e;
+}
+
+.task-scope-18 h1.highlight-red {
+  color: #ef4444;
+}
+
+.task-scope-17 menu,
+.task-scope-18 menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.task-scope-17 menu button,
+.task-scope-18 menu button {
+  padding: 0.55rem 1.4rem;
+  border-radius: 6px;
+  border: 1px solid #6366f1;
+  background: #312e81;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.task-scope-17 menu button:hover,
+.task-scope-18 menu button:hover {
+  background: #4338ca;
+}
+
+@media (max-width: 640px) {
+  .js-inputs-grid {
+    grid-template-columns: 1fr;
+  }
+}
